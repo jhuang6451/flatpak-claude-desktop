@@ -28,6 +28,11 @@
     <binary>claude</binary>
   </provides>
   <releases>
+    <release version="18.35363.2" date="2026-12-04">
+      <description>
+        <p>Anthropic Claude Desktop Linux release 18.35363.2.</p>
+      </description>
+    </release>
     <release version="18.19841.1" date="2026-12-02">
       <description>
         <p>Anthropic Claude Desktop Linux release 18.19841.1.</p>
